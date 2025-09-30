@@ -26,3 +26,12 @@ Assignment output format:
 Step 7: Send us the live API endpoint with auth details.
 
 Step 8: Share git(hub) repo link of the code you made during this assignment. You can use a public repo but avoid confidential information.
+
+## Steps with documentation
+
+### Step 1: Create a docker container with a Django app running a SQL database
+to create a docker container running ANY sql database, I decided to use docker-compose. This allows to deploy with minimal setup for other users and easy control.
+
+to setup django I follow the documentation on [creating a basic django app](https://docs.djangoproject.com/en/5.2/intro/tutorial01/). Connection between the container database and django app is not done in this step.
+
+### Step 2: Deploy preferably on Azure
