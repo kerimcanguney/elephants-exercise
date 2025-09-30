@@ -35,3 +35,5 @@ to create a docker container running ANY sql database, I decided to use docker-c
 to setup django I follow the documentation on [creating a basic django app](https://docs.djangoproject.com/en/5.2/intro/tutorial01/). Connection between the container database and django app is not done in this step.
 
 ### Step 2: Deploy preferably on Azure
+Azure sucks, I dont have free credits and can't renew since im not a student anymore.
+I Can't even login on AWS, So I will use Digital Ocean :).
