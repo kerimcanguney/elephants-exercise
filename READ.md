@@ -1,4 +1,9 @@
 # Elephants exercise
+Assignment was given by Elepahts, see details below.
+Link to application: https://django-app-3h7bs.ondigitalocean.app/
+credentials:
+    username: chun
+    password: Elly&Gil_K1ssing
 
 # Assignment details
 
@@ -36,4 +41,13 @@ to setup django I follow the documentation on [creating a basic django app](http
 
 ### Step 2: Deploy preferably on Azure
 Azure sucks, I dont have free credits and can't renew since im not a student anymore.
-I Can't even login on AWS, So I will use Digital Ocean :).
+I Can't even login on AWS, So I will use **Digital Ocean** :).
+
+### Step 3,4:
+To simulate the conversations I will use OpenAI. The key is provided with the assignment. The logic is implemented as a django command.
+I create 1 asking bot and 1 responding bot. To make life easier I also ask the responding bot to give a formatted answer in which the choosen top 3 foods are segmented/formatted.
+
+conversations are then saved in the database
+
+### Step 5,6
+authentication endpoints are added to the /api endpoint
