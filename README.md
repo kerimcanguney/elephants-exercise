@@ -12,6 +12,13 @@ credentials:
     password: Elly&Gil_K1ssing
 ```
 
+```
+endpoints:
+    api/top-vegan       # get top 3
+    api/                # get all
+    api/[id]            # get by id
+```
+
 # Assignment details
 
 Step 1: Create a docker container with a Django app running a SQL database
