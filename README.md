@@ -1,9 +1,16 @@
 # Elephants exercise
+
 Assignment was given by Elepahts, see details below.
-Link to application: https://django-app-3h7bs.ondigitalocean.app/
+
+Link to application: 
+    https://django-app-3h7bs.ondigitalocean.app/
+
+
+```
 credentials:
     username: chun
     password: Elly&Gil_K1ssing
+```
 
 # Assignment details
 
