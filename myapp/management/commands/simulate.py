@@ -33,7 +33,7 @@ class Command(BaseCommand):
                 answer_response = client.chat.completions.create(
                     model="gpt-3.5-turbo",
                     messages=[
-                        {"role": "system", "content": """You are responding to questions about food. 
+                        {"role": "system", "content": """You are responding to questions about food. Be either a vegan/vegetarian or not.
                         After your natural response, add a new line and provide the information in this exact format:
                         FOODS: food1, food2, food3
                         DIETARY: yes/no (yes if vegan/vegetarian, no if not)"""},
@@ -50,7 +50,7 @@ class Command(BaseCommand):
                     # split foods and diet
                     structured_data = parts[1].strip()
                     foods_part, dietary_part = structured_data.split('\nDIETARY:')
-                    
+                    print(dietary_part)
                     # split foods and get diet
                     foods = [f.strip() for f in foods_part.strip().split(',')][:3]
                     is_vegan_vegetarian = dietary_part.strip().lower() == 'yes' # variable will be false if condition not met
